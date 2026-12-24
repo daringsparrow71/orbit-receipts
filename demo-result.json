@@ -1,0 +1,33 @@
+{
+  "receipt": {
+    "tx_hash": "6500fc5a4edc48603c4d76413a5625d3b98a9acab100a3f0a29f872aec70445f",
+    "network": "testnet",
+    "payer": "GDDK5SJMMGLP7IJT2BQFIFVM6ETXBPLPXGPNXQM6SLIJILDUVE32RA5X",
+    "payee": "GA6JQQOV34K4UCP5WDTKJEXR5IHMRIMVMEXOGH2EP3WV74GIBQMHKOV7",
+    "amount_xlm": "25",
+    "deliverable_sha256": "538ba0dcf5ebb7a352b37edd434310dcc92bd16650f75902dbaf017f50aebf22",
+    "ledger": 6409528,
+    "created_at": "2026-12-24T00:14:58Z",
+    "explorer_url": "https://stellar.expert/explorer/testnet/tx/6500fc5a4edc48603c4d76413a5625d3b98a9acab100a3f0a29f872aec70445f"
+  },
+  "verdict": {
+    "valid": true,
+    "memo_matches_deliverable": true,
+    "payments": [
+      {
+        "from": "GDDK5SJMMGLP7IJT2BQFIFVM6ETXBPLPXGPNXQM6SLIJILDUVE32RA5X",
+        "to": "GA6JQQOV34K4UCP5WDTKJEXR5IHMRIMVMEXOGH2EP3WV74GIBQMHKOV7",
+        "amount_xlm": "25.0000000"
+      }
+    ],
+    "ledger": 6409528,
+    "created_at": "2026-12-24T00:14:58Z",
+    "source_account": "GDDK5SJMMGLP7IJT2BQFIFVM6ETXBPLPXGPNXQM6SLIJILDUVE32RA5X",
+    "tx_hash": "6500fc5a4edc48603c4d76413a5625d3b98a9acab100a3f0a29f872aec70445f",
+    "network": "testnet",
+    "deliverable_sha256": "538ba0dcf5ebb7a352b37edd434310dcc92bd16650f75902dbaf017f50aebf22",
+    "explorer_url": "https://stellar.expert/explorer/testnet/tx/6500fc5a4edc48603c4d76413a5625d3b98a9acab100a3f0a29f872aec70445f"
+  },
+  "client_public": "GDDK5SJMMGLP7IJT2BQFIFVM6ETXBPLPXGPNXQM6SLIJILDUVE32RA5X",
+  "agent_public": "GA6JQQOV34K4UCP5WDTKJEXR5IHMRIMVMEXOGH2EP3WV74GIBQMHKOV7"
+}
